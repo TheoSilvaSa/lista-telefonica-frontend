@@ -1,0 +1,21 @@
+<p-panel header="Lista Telefônica">
+  <div class="p-fluid">
+    <div class="field">
+      <label for="nome">Nome</label>
+      <input id="nome" type="text" pInputText [(ngModel)]="nome">
+    </div>
+
+    <div class="field mt-2">
+      <label for="telefone">Telefone</label>
+      <input id="telefone" type="text" pInputText [(ngModel)]="telefone">
+    </div>
+  </div>
+
+  <p *ngIf="nome" class="mt-3">
+    Nome: {{nome}} </p>
+
+  <p-button
+    class="mt-3"
+    [label]="labelNovoContato"
+    (click)="novoContato()">
+  </p-button> </p-panel>

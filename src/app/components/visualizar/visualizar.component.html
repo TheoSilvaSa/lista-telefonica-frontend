@@ -1,0 +1,13 @@
+<p-panel header="Detalhes do Contato">
+  <div *ngIf="contato; else naoEncontrado">
+    <p><strong>ID:</strong> {{ contato.id }}</p>
+    <p><strong>Nome:</strong> {{ contato.nome }}</p>
+    <p><strong>Telefone:</strong> {{ contato.telefone }}</p>
+  </div>
+  
+  <ng-template #naoEncontrado>
+    <p>Contato não encontrado.</p>
+  </ng-template>
+
+  <button pButton type="button" label="Voltar para a Lista" routerLink="/lista" class="p-button-secondary mt-3"></button>
+</p-panel>

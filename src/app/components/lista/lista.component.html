@@ -1,0 +1,25 @@
+<p-panel header="Contatos Salvos">
+  <ul class="list-none p-0 m-0">
+    <li *ngFor="let contato of contatos" class="flex align-items-center justify-content-between mb-2 p-2 border-round-sm" style="background-color: #f8f9fa;">
+      
+      <span>{{ contato.nome }} - {{ contato.telefone }}</span>
+      
+      <div>
+        <p-button 
+          label="Visualizar" 
+          (click)="visualizar(contato.id)" 
+          styleClass="p-button-info p-button-sm">
+        </p-button>
+        
+        <p-button 
+          label="Excluir" 
+          (click)="excluir(contato.id)" 
+          styleClass="p-button-danger p-button-sm ml-2">
+        </p-button>
+      </div>
+
+    </li>
+  </ul>
+
+  <button pButton type="button" label="Adicionar Novo Contato" routerLink="/home" class="p-button-secondary mt-3"></button>
+</p-panel>
